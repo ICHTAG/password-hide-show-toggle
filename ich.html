@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="ich.css">
+
+</head>
+
+<body>
+    <div class="input-box">
+        <input type="password" placeholder="password" id="password">
+        <p class="eye-close" id="eye">SHOW</p>
+    </div>
+    <script>
+        const password = document.getElementById("password");
+        const  eye = document.getElementById("eye");
+        eye.addEventListener("click", () => {
+            if (password.type == "password") {
+                password.type = "text";
+                eye.innerText = "HIDE";
+            } else {
+                password.type = "password";
+                eye.innerHTML = "SHOW";
+            }
+        })
+    </script>
+</body>
+
+</html>

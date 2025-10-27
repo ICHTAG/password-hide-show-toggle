@@ -1,0 +1,64 @@
+/* Reset default spacing */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Page background */
+
+body {
+    background: linear-gradient(135deg, #004aad, #00d4ff);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* Input box container */
+
+.input-box {
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    width: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+}
+
+
+/* Password input */
+
+.input-box input {
+    width: 80%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+
+/* Eye toggle */
+
+#eye {
+    cursor: pointer;
+    font-weight: bold;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 6px 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+#eye:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffeb3b;
+}
